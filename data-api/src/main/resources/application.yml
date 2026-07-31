@@ -1,0 +1,20 @@
+server:
+  port: 8081
+  error:
+    whitelabel:
+      enabled: false
+
+spring:
+  application:
+    name: data-api
+  jackson:
+    default-property-inclusion: non_null
+
+app:
+  internal:
+    # Shared secret expected in the X-Internal-Token header. Required: the app refuses to start without it.
+    token: ${INTERNAL_TOKEN}
+
+logging:
+  level:
+    root: INFO
